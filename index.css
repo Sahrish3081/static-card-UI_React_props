@@ -1,0 +1,5 @@
+@import "tailwindcss";
+body {
+  @apply bg-gray-300; /* Tailwind ka class use karke background change */
+  color: black; /* optional text color */
+}
